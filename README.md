@@ -676,17 +676,20 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0112-path-sum](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0257-binary-tree-paths/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0112-path-sum](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0257-binary-tree-paths/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0112-path-sum](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0112-path-sum/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -694,6 +697,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0112-path-sum](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0112-path-sum/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0257-binary-tree-paths/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/0617-merge-two-binary-trees/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
