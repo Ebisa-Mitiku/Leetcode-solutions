@@ -6,25 +6,23 @@ class Solution:
         if n==1:
             return 0
 
-        average={}
-        prefix=[nums[0]]
-        avZero=abs(nums[0]-(total-nums[0])//(n-1))
-        average[0]=avZero
+        prefix=nums[0]
+        minAverage=abs(prefix-(total-prefix)//(n-1))
+        ans=0
+        
    
     
-        for i in range(1,len(nums)-1):
-            prefix.append(nums[i]+prefix[i-1])
-            current=prefix[-1]
-        
-            av=abs((current//(i+1))-((total-current)//(n-i-1)))
-            
-            average[i]=av
+        for i in range(1,len(nums)):
+            prefix+=nums[i]
+            if i==n-1:
+                averageDifference=prefix//n
+            else:
+                averageDifference=abs((prefix//(i+1))-((total-prefix)//(n-i-1)))
 
-        average[n-1]=total//n
-
-        sortedav=sorted(average.items(),key=lambda x:x[1])  
-        return sortedav[0][0]  
-
+            if averageDifference<minAverage:
+                minAverage=averageDifference
+                ans=i
+        return ans
 
 
         
