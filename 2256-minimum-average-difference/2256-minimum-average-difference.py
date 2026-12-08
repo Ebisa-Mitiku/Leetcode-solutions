@@ -3,25 +3,23 @@ class Solution:
          
         total=sum(nums)
         n=len(nums)
-        if n==1:
-            return 0
 
-        prefix=nums[0]
-        minAverage=abs(prefix-(total-prefix)//(n-1))
-        ans=0
+        prefix,ans=0,0
+        min_diff=float("inf")
         
-   
     
-        for i in range(1,len(nums)):
+        for i in range(n):
             prefix+=nums[i]
-            if i==n-1:
-                averageDifference=prefix//n
-            else:
-                averageDifference=abs((prefix//(i+1))-((total-prefix)//(n-i-1)))
+            
+            left_avg=prefix//(i+1)
+            right_avg=0 if i==n-1 else (total-prefix)//(n-i-1)
 
-            if averageDifference<minAverage:
-                minAverage=averageDifference
+            current_avg_diff=abs(left_avg-right_avg)
+
+            if current_avg_diff<min_diff:
+                min_diff=current_avg_diff
                 ans=i
+                
         return ans
 
 
