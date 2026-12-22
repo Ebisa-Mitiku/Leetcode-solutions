@@ -11,6 +11,7 @@ class Solution:
         ans=0
         for i in range(d):
             ans+=counts[i]
+        print(counts)
         return ans
         
 
