@@ -124,6 +124,7 @@
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -494,6 +495,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ebisa-Mitiku/Leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
