@@ -5,7 +5,7 @@ class Solution:
         for i in range(len(arr)):
             if freq[arr[i]]==1:
                 x+=1
-            if x==k:
-                return arr[i]
+                if x==k:
+                    return arr[i]
         return ""
         
